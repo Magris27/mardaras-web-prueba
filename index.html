@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#e9e0d5">
+<title>Grupo Mardaras · Movemos, elevamos, construimos</title>
+<meta name="description" content="Grupo Mardaras: transporte especial, grúas, obra civil, gestión de residuos, alquiler de maquinaria y personal técnico para la industria y la energía. Desde 1997.">
+<link rel="icon" href="assets/simbolo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Unbounded:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="estilos.css"><link rel="stylesheet" href="prueba.css"><link rel="stylesheet" href="mardaras.css">
+
+<script>
+/* Decide antes de pintar si se muestra la entrada: una vez por sesión, o siempre con ?entrada=ver. */
+(function () {
+  var root = document.documentElement, show = true;
+  root.classList.add('js');
+  try {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || location.hash) show = false;
+    else if (sessionStorage.getItem('mardaras-entrada') && new URLSearchParams(location.search).get('entrada') !== 'ver') show = false;
+  } catch (e) {}
+  root.classList.add(show ? 'con-entrada' : 'abierta');
+})();
+</script>
+</head>
+<body>
+
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<!-- Entrada: el círculo de la M. El metraje se ve a través de la letra y la cámara la atraviesa. -->
+<svg class="entrada" aria-hidden="true" focusable="false">
+  <g class="entrada__placa">
+    <path fill="#e9e0d5" fill-rule="evenodd" d="M-200000 -200000H200000V200000H-200000Z M100 1A99 99 0 1 0 100 199A99 99 0 1 0 100 1Z"/>
+    <path fill="#6e3e2b" fill-rule="evenodd" d="M100 0A100 100 0 1 0 100 200A100 100 0 1 0 100 0Z M32 152L52 46H74L100 122L126 46H148L168 152H148L134 82L108 152H92L66 82L52 152Z"/>
+    <path class="entrada__canal" fill="#b9e9ff" d="M32 152L52 46H74L100 122L126 46H148L168 152H148L134 82L108 152H92L66 82L52 152Z"/>
+  </g>
+</svg>
+
+<header class="cabecera">
+  <a class="cabecera__marca" href="#contenido" aria-label="Grupo Mardaras, inicio"><img src="assets/grupo-mardaras.png" width="900" height="352" alt="Grupo Mardaras"></a>
+  <nav class="cabecera__nav" aria-label="Principal">
+    <a href="#recorrido">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#clientes">Clientes</a>
+    <a class="boton boton--negro" href="#consulta">Pedir presupuesto</a>
+  </nav>
+</header>
+
+<main id="contenido" tabindex="-1">
+
+  <section class="portada" aria-labelledby="titulo">
+    <div class="portada__film">
+    </div>
+    <div class="portada__texto">
+      <h1 id="titulo"><span class="linea"><span>Movemos,</span></span><span class="linea"><span>elevamos,</span></span><span class="linea"><span>construimos.</span></span></h1>
+      <div class="portada__pie">
+        <p>Transporte especial, grúas, obra civil y personal técnico para la industria y la energía. Con medios propios y disponibilidad inmediata, desde 1997.</p>
+        <div class="portada__acciones">
+          <a class="llamada" href="#consulta"><span>Pedir presupuesto</span><i aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="planos" role="group" aria-label="Vídeos de la empresa">
+        <button class="film-pausa" type="button" aria-pressed="false" aria-label="Pausar vídeo" hidden></button>
+        <output id="montaje-estado" class="solo-lector" aria-live="polite"></output>
+      </div>
+    </div>
+  </section>
+
+  <section class="manifiesto" aria-label="Qué hacemos">
+    <p class="manifiesto__frase" data-palabras>Empezamos en el transporte por carretera. Hoy ponemos sobre el terreno todo lo que un proyecto necesita: los camiones, las grúas, la obra y las personas.</p>
+    <p class="manifiesto__opciones">Más de treinta años, más de 150 clientes y trabajos en más de siete países. Con certificaciones ISO 9001, ISO 14001 e ISO 45001, y un único interlocutor para todo el proyecto o solo para la parte que necesites.</p>
+  </section>
+
+  <section class="recorrido" id="recorrido" aria-labelledby="recorrido-titulo">
+    <div class="recorrido__fijo">
+      <div class="recorrido__cabeza">
+        <h2 id="recorrido-titulo">Los servicios</h2>
+        <p>Siete servicios con medios propios. Se contratan juntos o por separado.</p>
+      </div>
+      <div class="ruta" aria-hidden="true">
+        <span class="ruta__extremo">Encargo</span>
+        <div class="ruta__via"><img class="ruta__carga" src="assets/simbolo.svg" width="200" height="200" alt=""></div>
+        <span class="ruta__extremo">Entrega</span>
+      </div>
+      <ol class="etapas">
+        <li class="etapa">
+          <figure>
+            <img src="assets/transporte.jpg" width="1200" height="614" decoding="async" alt="Camión de Grupo Mardaras con góndola cargada.">
+            <video muted loop playsinline preload="none" aria-hidden="true" data-film="camion" data-al-ver></video>
+          </figure>
+          <div class="etapa__texto">
+            <span class="etapa__numero" aria-hidden="true">1</span>
+            <h3>Transporte especial</h3>
+            <p>Cargas sobredimensionadas, mercancías peligrosas ADR de todas las clases y residuos, en España y fuera. Con almacenamiento temporal de equipos.</p>
+            <a href="#consulta" data-etapas="transporte">Consultar solo el transporte</a>
+          </div>
+        </li>
+        <li class="etapa">
+          <figure>
+            <img src="assets/gruas.jpg" width="1200" height="900" decoding="async" alt="Dos grúas izan un equipo sobre una góndola.">
+            <video muted loop playsinline preload="none" aria-hidden="true" data-film="portada-2-pluma" data-al-ver></video>
+          </figure>
+          <div class="etapa__texto">
+            <span class="etapa__numero" aria-hidden="true">2</span>
+            <h3>Grúas y elevación</h3>
+            <p>Grúas todoterreno y sobre camión, manipuladores telescópicos 4x4, carretillas y plataformas. Permisos incluidos.</p>
+            <a href="#consulta" data-etapas="grúas">Consultar solo las grúas</a>
+          </div>
+        </li>
+        <li class="etapa">
+          <figure><img src="assets/obra.jpg" width="1200" height="900" decoding="async" alt="Excavadora trabajando junto a un contenedor."></figure>
+          <div class="etapa__texto">
+            <span class="etapa__numero" aria-hidden="true">3</span>
+            <h3>Obra civil</h3>
+            <p>Accesos, movimientos de tierras y cimentaciones para emplazamientos de pozo y planta, y la restauración del terreno al terminar.</p>
+            <a href="#consulta" data-etapas="obra civil">Consultar solo la obra civil</a>
+          </div>
+        </li>
+        <li class="etapa">
+          <figure><img src="assets/residuos.jpg" width="1200" height="793" decoding="async" alt="Cisterna de Grupo Mardaras en una planta."></figure>
+          <div class="etapa__texto">
+            <span class="etapa__numero" aria-hidden="true">4</span>
+            <h3>Gestión de residuos</h3>
+            <p>Recortes de perforación, lodos y residuos industriales: almacenamiento en el emplazamiento, transporte y entrega en instalación autorizada.</p>
+            <a href="#consulta" data-etapas="gestión de residuos">Consultar solo los residuos</a>
+          </div>
+        </li>
+        <li class="etapa">
+          <figure><img src="assets/tuberia.jpg" width="1200" height="900" decoding="async" alt="Operarios revisando tubería sobre bancadas."></figure>
+          <div class="etapa__texto">
+            <span class="etapa__numero" aria-hidden="true">5</span>
+            <h3>Limpieza de tubería</h3>
+            <p>Cepillado interior, lavado a alta presión, secado e inhibidor de corrosión de la tubería de perforación, y clasificación de cada tubo.</p>
+            <a href="#consulta" data-etapas="limpieza de tubería">Consultar solo la tubería</a>
+          </div>
+        </li>
+        <li class="etapa">
+          <figure><img src="assets/alquiler.jpg" width="1200" height="900" decoding="async" alt="Manipulador telescópico moviendo tubería dentro de una nave."></figure>
+          <div class="etapa__texto">
+            <span class="etapa__numero" aria-hidden="true">6</span>
+            <h3>Alquiler de equipos</h3>
+            <p>Manipuladores, carretillas, plataformas y generadores; oficinas, comedores, dormitorios y sanitarios para montar un campamento completo.</p>
+            <a href="#consulta" data-etapas="alquiler de equipos">Consultar solo el alquiler</a>
+          </div>
+        </li>
+        <li class="etapa">
+          <figure><img src="assets/personal.jpg" width="1200" height="591" decoding="async" alt="Técnico de Grupo Mardaras en una instalación nevada."></figure>
+          <div class="etapa__texto">
+            <span class="etapa__numero" aria-hidden="true">7</span>
+            <h3>Personal técnico</h3>
+            <p>Cuadrillas para tierra y mar: personal de torre y de piso, riggers, mecánicos, electricistas y perforadores, con certificación HUET para offshore.</p>
+            <a href="#consulta" data-etapas="personal técnico">Consultar solo el personal</a>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="papeles" id="proyectos" aria-labelledby="papeles-titulo">
+    <div class="papeles__cabeza">
+      <p class="papeles__entrada">Proyectos</p>
+      <h2 id="papeles-titulo">Ya lo hemos <span class="pegado"><mark>hecho</mark>.</span></h2>
+      <p class="papeles__texto">Almacenamientos de gas, campos de perforación y plataformas. Estos son algunos de los trabajos en los que hemos puesto transporte, grúas, obra y personal.</p>
+      <a class="llamada llamada--negra" href="#consulta"><span>Consultar un proyecto</span><i aria-hidden="true"></i></a>
+    </div>
+    <ol class="papeles__lista">
+      <li><h3>Gaviota, Yela y Serrablo</h3><p>Enagás. Transporte e izado de equipos pesados y repuestos, tanques para agua de producción, personal técnico y gestión de residuos en las campañas de mantenimiento.</p></li>
+      <li><h3>Marismas</h3><p>Trinity y Naturgy, Huelva. Mejora de accesos, transporte de compresores y turbinas, residuos y personal para el reacondicionamiento de pozos.</p></li>
+      <li><h3>Poseidón</h3><p>Repsol, Golfo de Cádiz. Movilización de maquinaria y materiales hasta puerto, módulos para la base en tierra y residuos de las pruebas de producción.</p></li>
+      <li><h3>Viura</h3><p>Heyco Energy, La Rioja. Transporte especial de equipos de perforación, apoyo en obra civil y gestión de residuos en el campo de gas.</p></li>
+      <li><h3>Campañas de workover</h3><p>Pozos de petróleo y gas en España. Movilización de equipos, grúas para izar tubería, personal de apoyo y gestión de fluidos y recortes.</p></li>
+    </ol>
+  </section>
+
+  <section class="verbos" id="cobertura" aria-labelledby="verbos-titulo">
+    <p class="verbos__entrada">Donde esté el proyecto</p>
+    <div class="verbos__ventana">
+      <img src="assets/portada-22.jpg" width="1800" height="712" loading="lazy" decoding="async" alt="">
+      <video muted loop playsinline preload="none" aria-hidden="true" data-film="portada-5-plataforma" data-al-ver></video>
+      <h2 id="verbos-titulo">En tierra.<br>En puerto.<br>En mar.</h2>
+    </div>
+    <div class="verbos__pie">
+      <p>Con base en Cantabria, la flota, la maquinaria y los módulos viajan adonde esté el trabajo: toda España y más de siete países.</p>
+      <a class="llamada" href="#consulta"><span>Pedir presupuesto</span><i aria-hidden="true"></i></a>
+    </div>
+  </section>
+
+  <section class="clientes" id="clientes" aria-labelledby="clientes-titulo">
+    <div class="clientes__cabeza">
+      <h2 id="clientes-titulo">Clientes</h2>
+      <p>Operadoras y contratistas con los que trabajamos.</p>
+    </div>
+    <ul class="clientes__lista">
+      <li>Repsol</li><li>Enagás</li><li>Naturgy</li><li>Heyco Energy</li><li>Tarba</li>
+      <li>Halliburton</li><li>Schlumberger</li><li>Weatherford</li><li>Endesa</li><li>Newpark</li>
+      <li>Frames</li><li>ACS</li><li>UFG</li><li>BOPS</li><li>ITAG</li>
+    </ul>
+  </section>
+
+  <section class="consulta" id="consulta" aria-labelledby="consulta-titulo">
+    <h2 id="consulta-titulo" class="consulta__titulo">Cuéntanos tu proyecto</h2>
+    <form class="frase" id="frase" novalidate>
+      <p class="frase__linea">
+        <label for="mercancia" id="mercancia-etiqueta">Tengo</label>
+        <span class="frase__hueco"><select id="mercancia" name="mercancia">
+          <option value="un proyecto de perforación">un proyecto de perforación</option>
+          <option value="una planta industrial">una planta industrial</option>
+          <option value="una obra">una obra</option>
+          <option value="otro proyecto">otro proyecto</option>
+        </select></span>
+      </p>
+      <fieldset class="frase__linea">
+        <legend>y necesito</legend>
+        <label class="ficha"><input type="checkbox" name="etapa" value="transporte" checked><span>transporte</span></label>
+        <label class="ficha"><input type="checkbox" name="etapa" value="grúas" checked><span>grúas</span></label>
+        <label class="ficha"><input type="checkbox" name="etapa" value="obra civil" checked><span>obra civil</span></label>
+        <label class="ficha"><input type="checkbox" name="etapa" value="gestión de residuos"><span>residuos</span></label>
+        <label class="ficha"><input type="checkbox" name="etapa" value="limpieza de tubería"><span>tubería</span></label>
+        <label class="ficha"><input type="checkbox" name="etapa" value="alquiler de equipos"><span>alquiler</span></label>
+        <label class="ficha"><input type="checkbox" name="etapa" value="personal técnico"><span>personal</span></label>
+      </fieldset>
+      <div class="frase__detalle">
+        <label for="detalle">Lugar y fechas, si ya los sabes</label>
+        <textarea id="detalle" name="detalle" rows="2" placeholder="Por ejemplo: campaña de mantenimiento en Huelva, primavera"></textarea>
+      </div>
+      <div class="frase__envio">
+        <p class="frase__resumen" id="resumen" role="status"></p>
+        <div class="frase__acciones">
+          <a class="llamada llamada--negra llamada--sigue" id="abrir-correo" href="mailto:jlmardaras@jlmardaras.es"><span>Abrir el correo con la consulta</span><i aria-hidden="true"></i></a>
+          <a class="llamada llamada--linea" href="tel:+34942635959"><span>Llamar al 942 63 59 59</span></a>
+        </div>
+        <p class="frase__nota">Se abre tu programa de correo con la consulta ya escrita. No se envía nada hasta que tú lo decidas.</p>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="pie__firma">
+    <span class="pie__tiras" aria-hidden="true"></span>
+    <img class="pie__marca" src="assets/grupo-mardaras-claro.png" width="900" height="352" alt="Grupo Mardaras">
+  </div>
+  <div class="pie__contacto">
+    <a class="pie__telefono" href="tel:+34942635959">942 63 59 59</a>
+    <a class="pie__correo" href="mailto:jlmardaras@jlmardaras.es">jlmardaras@jlmardaras.es</a>
+  </div>
+  <div class="pie__datos">
+    <address>Bº Rebollar, s/n<br>Cacicedo de Camargo, Cantabria</address>
+    <nav aria-label="Secciones"><a href="#recorrido">Servicios</a><a href="#proyectos">Proyectos</a><a href="#clientes">Clientes</a><a href="#consulta">Pedir presupuesto</a></nav>
+    <nav aria-label="Información legal"><a href="https://www.jlmardaras.es/aviso-legal/">Aviso legal</a><a href="https://www.jlmardaras.es/politica-de-privacidad">Privacidad</a><a href="https://www.jlmardaras.es/politica-de-cookies/">Cookies</a></nav>
+  </div>
+  <div class="pie__cierre">
+    <p class="pie__legal">© 2026 JOSÉ LUIS MARDARAS E HIJOS, S.L. · Propuesta de web</p>
+  </div>
+</footer>
+<script src="web.js" defer></script>
+</body>
+</html>

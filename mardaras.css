@@ -1,0 +1,72 @@
+/* Grupo Mardaras sobre la base de la web de ELEVA.
+   Arena de fondo, marrón del logotipo como campo de color, azul claro de la M como acento.
+   Titulares en Unbounded, la letra ancha de la presentación de la empresa; texto en Jost, la del logotipo.
+   El motivo es el círculo de la M. */
+:root {
+  --gris: #e9e0d5;
+  --gris-claro: #f7f2eb;
+  --granate: #6e3e2b;
+  --negro: #23150e;
+  --azul: #b9e9ff;
+  --titular: "Unbounded", "Arial Black", Arial, sans-serif;
+  --texto: "Jost", "Century Gothic", Futura, Arial, sans-serif;
+}
+body { font-size: 18px; font-weight: 400; letter-spacing: 0; font-stretch: normal; }
+
+/* Unbounded es más ancha que la letra de ELEVA: los titulares bajan de cuerpo para ocupar lo mismo. */
+h1, h2, h3, .manifiesto__frase, .etapa__numero, .frase__linea, .frase__linea legend { font-weight: 800; letter-spacing: -.04em; font-stretch: normal; }
+.portada h1 { font-size: clamp(34px, 7.4vw, 128px); font-weight: 800; line-height: .98; letter-spacing: -.05em; }
+.portada h1 .linea:last-child > span { color: var(--azul); }
+.abierta .linea:nth-child(3) > span { transition-delay: 180ms; }
+.manifiesto__frase { font-size: clamp(26px, 4vw, 66px); font-weight: 700; line-height: 1.1; max-width: 20ch; }
+.recorrido h2, .papeles h2 { font-size: clamp(32px, 4.6vw, 76px); font-weight: 800; }
+.etapa h3 { font-size: clamp(22px, 2vw, 32px); line-height: 1.06; }
+.etapa__numero { color: var(--granate); }
+.verbos__ventana h2 { font-size: clamp(34px, 9vw, 168px); font-weight: 900; letter-spacing: -.055em; }
+.pie__telefono { font-size: clamp(32px, 8.2vw, 148px); font-weight: 800; letter-spacing: -.05em; }
+.cabecera__nav .boton, .llamada { font-weight: 700; letter-spacing: -.02em; }
+.cabecera__nav .boton { font-size: 12.5px; }
+.cabecera__nav a:not(.boton):not(.idioma) { font-family: var(--texto); font-weight: 600; font-size: 16px; letter-spacing: 0; }
+.llamada { font-size: clamp(13px, 1.05vw, 15px); }
+.consulta__titulo, .verbos__entrada, .papeles__entrada { font-family: var(--texto); font-weight: 600; letter-spacing: 0; font-size: clamp(18px, 1.4vw, 21px); }
+.frase__linea, .frase__linea legend { font-size: clamp(24px, 3.9vw, 62px); }
+.papeles__lista h3 { font-size: clamp(19px, 1.7vw, 27px); }
+.papeles__lista li::before { font-weight: 800; }
+
+/* Logotipo */
+.cabecera__marca img { width: 138px; }
+@media (max-width: 760px) { .cabecera__marca img { width: 108px; } }
+@media (max-width: 380px) { .cabecera__marca img { width: 92px; } }
+
+/* El azul de la M como acento */
+.papeles h2 mark { background: var(--azul); color: var(--negro); }
+.manifiesto__opciones { border-left: 6px solid var(--azul); padding-left: clamp(16px, 1.6vw, 26px); }
+.plano i::after { background: var(--azul); }
+
+/* La vía del recorrido: una línea y el círculo de la M rodando por ella */
+.ruta__via { --simbolo: 64px; height: var(--simbolo); background: none; }
+.ruta__via::before, .ruta__via::after { clip-path: none; top: calc(50% - 4px); bottom: auto; height: 8px; border-radius: 4px; background: currentColor; }
+.ruta__via::before { color: rgb(35 21 14 / .16); }
+.ruta__via::after { color: var(--granate); width: calc(var(--avance, 0) * (var(--via, 600px) - var(--simbolo)) + var(--simbolo) * .5); }
+.ruta__carga { width: var(--simbolo); height: var(--simbolo); rotate: calc(var(--avance, 0) * 720deg); }
+@media (max-width: 760px) { .ruta__via { --simbolo: 48px; } }
+
+/* Tres lugares: el metraje se ve dentro de las letras */
+.verbos__ventana img, .verbos__ventana video { filter: brightness(1.2) contrast(1.05) saturate(1.1); }
+.verbos__ventana h2 { padding: .16em 0 .14em; line-height: 1; }
+
+/* Clientes */
+.clientes { background: var(--gris-claro); padding: clamp(72px, 12vh, 140px) var(--margen); }
+.clientes__cabeza { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px 32px; margin-bottom: clamp(28px, 4vh, 52px); }
+.clientes h2 { font-size: clamp(32px, 4.6vw, 76px); line-height: .95; }
+.clientes__cabeza p { font-size: clamp(18px, 1.4vw, 21px); font-weight: 500; }
+.clientes__lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 8px solid var(--negro); }
+.clientes__lista li { font-family: var(--titular); font-weight: 700; font-size: clamp(14px, 1.5vw, 24px); letter-spacing: -.03em; padding: clamp(18px, 2.4vw, 34px) 0; border-bottom: 2px solid var(--negro); }
+@media (max-width: 900px) { .clientes__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .clientes__lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } .clientes__lista li { font-size: 15px; } }
+
+/* Pie: el logotipo en claro, sin las tiras de ELEVA */
+.pie__firma { --logo: min(46vw, 520px); margin-left: 0; }
+.pie__tiras { display: none; }
+
+@media (max-width: 760px) { .pie__firma { --logo: 64vw; } }

@@ -1,0 +1,10 @@
+
+.prueba-aviso{position:absolute;top:calc(var(--cabecera) + 12px);left:var(--margen);right:var(--margen);z-index:2;font:500 11px/1.4 Arial,sans-serif;letter-spacing:.08em;text-align:center;color:#fff;background:#000a;padding:8px 12px;pointer-events:none}
+.portada__film .montaje-film{object-fit:cover;object-position:50% 50%;background:#101010;opacity:0;transition:opacity .18s linear}
+.portada__film .montaje-film.con-imagen{opacity:1}
+@media(max-width:760px){.portada{min-height:760px}.portada__texto{gap:16px}.portada__pie p{font-size:16px}.prueba-aviso{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.portada__film .montaje-film{transition:none}}
+
+.manifiesto__opciones{max-width:58ch;margin-top:clamp(32px,5vw,64px);font-size:clamp(18px,1.7vw,24px);line-height:1.5;text-wrap:pretty}
+
+.portada__film{overflow:hidden}
